@@ -47,7 +47,7 @@ logical zone width | ```/header/geom/dx1```, ```/header/geom/dx2```, ```/header/
 
 Finally, the header also includes metric parameters according to the metric identified in the ```/header/metric``` string variable. These parameters, along with an understanding of the specified metric form, enable conversion between logical coordinates and (especially) Kerr-Schild coordinates. Metric variables are rooted at ```/header/geom/$METRIC``` where ```$MERTIC``` is defined by ```/header/metric```.
 
-For a mathematical description of how to use metric parameters, [click here](coordinates).
+For a mathematical description of how to use metric parameters, [click here](Coordinates).
 
 ### Fluid data
 
