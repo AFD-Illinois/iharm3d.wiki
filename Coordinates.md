@@ -1,6 +1,3 @@
-Coordinates
-----
-
 Illinois codes are designed to be coordinate-agnostic. In practice, this means knowledge of the metric is abstracted to two functions: a "coord" function which maps from logical (internal grid) coordinates to Kerr-Schild ones and also a "get covariant metric" function which populates ```double gcov[4][4]```, the covariant metric, as a function of position on that logical grid. Auxiliary functions then provide things like the connection coefficients by performing numerical derivatives.
 
 For our black hole simulations, we use one of several modified versions of Kerr-Schild coordinates for our logical coordinates. They are explained briefly below:
