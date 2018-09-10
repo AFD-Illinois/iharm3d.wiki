@@ -37,9 +37,9 @@ use of radiation physics (sets units) | ```/header/has_radiation``` | int | flag
 notes | ```/header/notes``` | string | 
 thermodynamic gamma of electrons | ```/header/gam_e``` | double | if has_electrons
 thermodynamic gamma of ions | ```/header/gam_p``` | double | if has_electrons
-length unit (code -> cgs) | ```/header/units/L_unit``` | double if has_radiation
-mass unit (code -> cgs) | ```/header/units/M_unit``` | double if has_radiation
-time unit (code -> cgs) | ```/header/units/T_unit``` | double if has_radiation
+length unit (code -> cgs) | ```/header/units/L_unit``` | double | if has_radiation
+mass unit (code -> cgs) | ```/header/units/M_unit``` | double | if has_radiation
+time unit (code -> cgs) | ```/header/units/T_unit``` | double | if has_radiation
 
 
 Header data also includes geometric information about the grid within the ```/header/geom``` group. The logical grid description is given by the six double values described below:
